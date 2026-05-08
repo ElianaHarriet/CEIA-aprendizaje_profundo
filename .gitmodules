@@ -1,0 +1,4 @@
+[submodule "aprendizaje_profundo"]
+	path = aprendizaje_profundo
+	url = https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/aprendizaje_profundo.git
+	branch = ap_2026
