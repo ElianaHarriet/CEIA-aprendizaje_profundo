@@ -28,11 +28,21 @@ Para inicializar y descargar el submódulo después de clonar el repositorio:
 git submodule update --init --recursive
 ```
 
+### Entorno virtual (uv)
+El proyecto usa [uv](https://github.com/astral-sh/uv) para gestionar el entorno virtual y las dependencias.
+
+```bash
+uv venv .venv --python 3.11
+uv pip install -r requirements.txt
+```
+
 ## Estructura
 
 ```
 CEIA-aprendizaje_profundo/
 ├── aprendizaje_profundo/    # Submódulo con materiales del curso (rama ap_2026)
+├── TP1/                     # Trabajos prácticos
+├── requirements.txt         # Dependencias del proyecto
 └── README.md                # Este archivo
 ```
 
@@ -49,7 +59,13 @@ CEIA-aprendizaje_profundo/
    git submodule update --init --recursive
    ```
 
-3. **Verificar la configuración local:**
+3. **Crear entorno virtual e instalar dependencias:**
+   ```bash
+   uv venv .venv --python 3.11
+   uv pip install -r requirements.txt
+   ```
+
+4. **Verificar la configuración local:**
    ```bash
    git config --local -l | grep user
    ```
