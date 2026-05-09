@@ -1,0 +1,1 @@
+1. El TP pide np.random.randn() específicamente. Preguntar si se puede usar np.random.default_rng() para generar el ruido, ya que es la forma recomendada en NumPy moderno. Si se permite, usaré esa función para garantizar reproducibilidad y mejores prácticas.
