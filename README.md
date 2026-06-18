@@ -2,19 +2,7 @@
 
 Repositorio privado para el curso de Aprendizaje Profundo de la Carrera de Especialización en Inteligencia Artificial (CEIA) - FIUBA.
 
-## Configuración
-
-### Variables de usuario (locales)
-Este repositorio utiliza variables de git configuradas **localmente** (no globales) para mantener separadas las credenciales de trabajo:
-
-```bash
-git config --local user.name "ElianaHarriet"
-git config --local user.email "eharriet@fi.uba.ar"
-```
-
-Estas variables solo aplican a este repositorio y no afectan la configuración global de tu sistema.
-
-### Submódulo
+## Submódulo
 El repositorio incluye un submódulo con el contenido del curso:
 
 ```
